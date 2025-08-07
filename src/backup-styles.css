@@ -1,0 +1,68 @@
+/* Alternative CSS without @apply directives if PostCSS issues persist */
+
+/* Base styles */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Drag and drop styles */
+.drag-item {
+  cursor: move;
+  border: 2px dashed #d1d5db;
+  padding: 8px;
+  margin: 4px;
+  border-radius: 8px;
+  background-color: white;
+  transition: border-color 0.2s ease;
+}
+
+.drag-item:hover {
+  border-color: #60a5fa;
+}
+
+.drop-zone {
+  min-height: 384px;
+  border: 2px dashed #d1d5db;
+  border-radius: 8px;
+  padding: 16px;
+  background-color: #f9fafb;
+}
+
+.drop-zone.active {
+  border-color: #60a5fa;
+  background-color: #eff6ff;
+}
+
+.form-field {
+  margin-bottom: 16px;
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background-color: white;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.2s ease;
+}
+
+.form-field:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.field-palette {
+  background-color: white;
+  border-right: 1px solid #e5e7eb;
+  padding: 16px;
+  overflow-y: auto;
+  width: 256px;
+}
+
+.form-canvas {
+  flex: 1;
+  padding: 24px;
+  background-color: #f3f4f6;
+  overflow-y: auto;
+}
